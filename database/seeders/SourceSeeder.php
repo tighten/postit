@@ -11,7 +11,7 @@ class SourceSeeder extends Seeder
     protected $sources = [
         [
             'name' => 'Tighten Blog',
-            'feed_url' => 'https://tighten.co/blog/feed.atom',
+            'feed_url' => 'https://tighten.com/insights/feed.atom',
         ],
         // [
         //     'name' => 'Twenty Percent Time',
